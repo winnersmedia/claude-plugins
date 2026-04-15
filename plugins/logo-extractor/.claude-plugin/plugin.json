@@ -1,0 +1,12 @@
+{
+  "name": "logo-extractor",
+  "description": "Extract website logos and produce web-optimised 250x250 PNGs. Includes both an autonomous agent skill (use within Claude) and a standalone Flask web app for non-technical users.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Matthew",
+    "email": "matthew@winnersmedia.co.uk"
+  },
+  "homepage": "https://winnersmedia.co.uk",
+  "license": "MIT",
+  "keywords": ["logo", "extraction", "casino", "image-processing", "svg", "png"]
+}

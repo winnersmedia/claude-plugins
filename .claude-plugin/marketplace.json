@@ -1,0 +1,24 @@
+{
+  "name": "winnersmedia-plugins",
+  "owner": {
+    "name": "Winners Media",
+    "email": "matthew@winnersmedia.co.uk"
+  },
+  "metadata": {
+    "description": "Internal Claude plugins for Winners Media workflows."
+  },
+  "plugins": [
+    {
+      "name": "logo-extractor",
+      "source": "./plugins/logo-extractor",
+      "description": "Extract website logos and produce web-optimised 250x250 PNGs. Includes an autonomous extraction skill plus a self-hosted Flask web app for non-technical users.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Matthew",
+        "email": "matthew@winnersmedia.co.uk"
+      },
+      "category": "automation",
+      "tags": ["logo", "casino", "image-processing", "svg", "png", "scraping"]
+    }
+  ]
+}
